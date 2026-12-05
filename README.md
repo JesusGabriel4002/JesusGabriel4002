@@ -22,6 +22,10 @@
 
 ## 🚀 Projetos em destaque
 
+### [🔐 Cofre](https://github.com/JesusGabriel4002/cofre)
+Controle financeiro que roda 100% no navegador, sem servidor. Importa extratos **OFX e CSV** (com detecção de colunas e sem duplicatas), categoriza os gastos por regras e acompanha o **orçamento por categoria** com alertas. Tem painel com gráficos e backup em JSON. Regras de negócio testadas e CI no GitHub Actions.
+`React` `TypeScript` `Dexie/IndexedDB` `Tailwind v4` `Recharts` `Vitest`
+
 ### [🎮 Game Organizer](https://github.com/JesusGabriel4002/Game-Organizer)
 App desktop para Windows, com visual no estilo Notion, para organizar a biblioteca de jogos: jogando, pra zerar e zerados. Tem busca no **IGDB**, visualizações em tabela, kanban e galeria, metas com prazo, sessões de jogo e estatísticas. Os dados ficam em **SQLite** local.
 `TypeScript` `React` `SQLite` `IGDB API`
@@ -50,8 +54,8 @@ Sistema de FAQ com login, isolamento de dados por usuário e painel de administr
 | --- | --- |
 | Front-end | React, Next.js, TypeScript, Tailwind CSS, TanStack Query/Router, React Hook Form + Zod |
 | Back-end | Node.js, Fastify, BullMQ, Drizzle ORM, APIs REST |
-| Banco e infra | PostgreSQL, Supabase, Redis, SQLite, Vercel, Cloudflare Pages |
-| Qualidade | Vitest, Playwright, ESLint |
+| Banco e infra | PostgreSQL, Supabase, Redis, SQLite, IndexedDB (Dexie), Vercel, Cloudflare Pages |
+| Qualidade | Vitest, Playwright, ESLint, GitHub Actions |
 
 ---
 
